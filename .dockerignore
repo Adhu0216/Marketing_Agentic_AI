@@ -1,0 +1,15 @@
+# Secrets must never go into the image
+.env
+.env.*
+
+.git
+venv
+.venv
+**/__pycache__
+**/*.pyc
+
+# Local data (kept in S3 and PostgreSQL)
+generated_media
+knowledge
+
+tests

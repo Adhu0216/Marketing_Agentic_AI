@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project specific
+# Other env files (keep a blank example if you add one)
+.env.*
+!.env.example
+
+# Images and videos created by the app
+generated_media/
+
+# Documents uploaded by users
+knowledge/uploads/
